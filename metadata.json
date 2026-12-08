@@ -1,0 +1,6 @@
+{
+  "name": "Lebakeng Guesthouse",
+  "description": "Rooms, picnic and chilling sessions, overnight stays, and student accommodation in Phuthaditjhaba, Free State.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
