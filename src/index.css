@@ -70,6 +70,22 @@
   }
 }
 
+.hero-bg-zoom {
+  animation: heroZoomInOut 16s ease-in-out infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+@keyframes heroZoomInOut {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -81,7 +97,9 @@
     transition: none;
   }
 
-  .gallery-fade {
+  .gallery-fade,
+  .hero-bg-zoom {
     animation: none;
+    transform: none;
   }
 }

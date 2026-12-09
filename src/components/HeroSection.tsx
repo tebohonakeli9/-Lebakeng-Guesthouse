@@ -16,7 +16,7 @@ export function HeroSection() {
         src={HERO_MEDIA.src}
         alt={HERO_MEDIA.alt}
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-left md:object-center"
+        className="hero-bg-zoom absolute inset-0 w-full h-full object-cover object-left md:object-center"
       />
 
       <div className="relative z-10 w-full pl-14 pr-4 sm:pl-20 sm:pr-8 lg:pr-12 py-14 sm:py-20 flex justify-end">
